@@ -1,0 +1,63 @@
+# Ignore Python cache# Ignore Python cache
+
+__pycache__/__pycache__/
+
+*.py[cod]*.py[cod]
+
+*$py.class*$py.class
+
+*.so*.so
+
+.Python.Python
+
+
+
+# Virtual environment# Virtual environment
+tools/__pycache__
+tools/__init__.py
+
+.venv/
+
+__pycache__
+
+
+
+# Environment variables# Environment variables
+
+.env.env
+
+
+
+# IDE# IDE
+
+.vscode/.vscode/
+
+.idea/.idea/
+
+*.swp*.swp
+
+*.swo*.swo
+
+*~*~
+
+
+
+# Generated files# Generated files
+
+verdict_*.mdevolution_history.json
+
+evolution_report_*.json
+
+# Logs
+
+*.log# Logs
+
+*.log
+
+# OS files
+
+.DS_Store# OS files
+
+Thumbs.db.DS_Store
+
+Thumbs.db
